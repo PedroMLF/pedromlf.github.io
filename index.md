@@ -55,9 +55,15 @@ description: ""
 <div class="entries">
 
   <div class="entry">
+    <p class="entry-title"><a href="https://arxiv.org/abs/2612.26885">Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints</a></p>
+    <p><strong>Pedro Ferreira</strong>*, Thibaut Thonet*, Jos Rozen, Marc Dymetman.</p>
+    <p class="entry-meta"><em>arXiv preprint 2026</em> (* equal contribution)</p>
+  </div>
+
+  <div class="entry">
     <p class="entry-title"><a href="https://aclanthology.org/2026.blackboxnlp-1.30/">Does Out-of-Sight Equal Out-of-Mind in CoT Monitorability?</a></p>
     <p><strong>Pedro Ferreira</strong>, Wilker Aziz, Ivan Titov.</p>
-    <p class="entry-meta"><em>BlackboxNLP Workshop at EMNLP 2026</em>, Hungary 🇭🇺</p>
+    <p class="entry-meta"><em>BlackboxNLP Workshop at EMNLP 2026</em>, Budapest, Hungary 🇭🇺</p>
     <p class="entry-note">🏆 Best Paper (main track). Oral presentation.</p>
   </div>
 
@@ -108,8 +114,12 @@ description: ""
 
 <ul class="timeline">
   <li><span class="tl-date">2026</span>
-    <div class="tl-body"><p>Co-supervisor, MInf thesis, University of Edinburgh</p>
-      <p class="tl-note">Lyle Buist, <em>Using Linear Probes to Detect and Reduce Unfaithful CoT-Reasoning in LLM Responses</em>.</p></div></li>
+    <div class="tl-body"><p>Co-supervisor, University of Edinburgh</p>
+      <ul class="tl-sub">
+        <li>Lyle Buist (MInf Part 2), <em>Using Linear Probes to Detect and Reduce Unfaithful CoT-Reasoning in LLM Responses</em></li>
+        <li>Lyle Buist (MInf Part 1), <em>Sycophantic Behaviour and Bias in Large Language Model Question Answering</em></li>
+        <li>Cem Yilmaz (BSc Hons project), <em>Artificial Imposters: Investigating the deceptive capabilities of fine-tuned large language models in the game of Mafia</em></li>
+      </ul></div></li>
   <li><span class="tl-date">2024</span>
     <div class="tl-body"><p>Invited Lecturer, University of Amsterdam</p>
       <ul class="tl-sub">
